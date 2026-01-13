@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Live: Conversational Voice AI",
+  "description": "A real-time, low-latency voice assistant powered by Gemini 2.5 Flash Native Audio. Engage in fluid, natural conversations with a high-fidelity male voice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
